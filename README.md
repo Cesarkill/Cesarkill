@@ -89,7 +89,6 @@
 - `27/11` 🛰️ Transmitiu commits para [Cesarkill](https://github.com/Cesarkill/Cesarkill)
 - `27/11` 🛰️ Transmitiu commits para [leitor-corte-laser-wkradar](https://github.com/Cesarkill/leitor-corte-laser-wkradar)
 - `27/11` 🛰️ Transmitiu commits para [Cesarkill](https://github.com/Cesarkill/Cesarkill)
-- `27/11` 🛰️ Transmitiu commits para [leitor-corte-laser-wkradar](https://github.com/Cesarkill/leitor-corte-laser-wkradar)
 <!--LOG:END-->
 
 <a name="contato"></a>
