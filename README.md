@@ -86,9 +86,6 @@
 <!--LOG:START-->
 - `05/12` 🛰️ Transmitiu commits para [fatura-clara](https://github.com/Cesarkill/fatura-clara)
 - `28/11` 🛰️ Transmitiu commits para [ecomap-devs/semestre-4-flutter](https://github.com/ecomap-devs/semestre-4-flutter)
-- `27/11` 🛰️ Transmitiu commits para [Cesarkill](https://github.com/Cesarkill/Cesarkill)
-- `27/11` 🛰️ Transmitiu commits para [leitor-corte-laser-wkradar](https://github.com/Cesarkill/leitor-corte-laser-wkradar)
-- `27/11` 🛰️ Transmitiu commits para [Cesarkill](https://github.com/Cesarkill/Cesarkill)
 <!--LOG:END-->
 
 <a name="contato"></a>
