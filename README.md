@@ -85,7 +85,6 @@
 
 <!--LOG:START-->
 - `05/12` 🛰️ Transmitiu commits para [fatura-clara](https://github.com/Cesarkill/fatura-clara)
-- `28/11` 🛰️ Transmitiu commits para [ecomap-devs/semestre-4-flutter](https://github.com/ecomap-devs/semestre-4-flutter)
 <!--LOG:END-->
 
 <a name="contato"></a>
